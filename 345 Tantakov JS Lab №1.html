@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+        <h1>Практическая работа №1. Типы данных.</h1>
+        <input type="button" value="Задание №1" onClick="task1();">
+
+    <script>
+        function task1(){
+            // let day = prompt("Введите день месяца")
+            let dayMonth = prompt("Введите номер месяца (от 1 до 12)")
+            let dayWeek = prompt("Введите номер дня недели (от 1 до 7)")
+
+            let nameDayMonth;
+            let nameDayWeek;
+
+            switch(dayMonth) {
+                case "1":
+                    nameDay = "Январь";
+                    break;
+                
+                case "2":
+                    nameDay = "Февраль";
+                    break;
+                    
+                case "3":
+                    nameDay = "Март";
+                    break;                    
+
+                case "4":
+                    nameDay = "Апрель";
+                    break;
+
+                case "5":
+                    nameDay = "Май";
+                    break;
+
+                case "6":
+                    nameDay = "Июнь";
+                    break;
+
+                case "7":
+                    nameDay = "Июль";
+                    break;
+
+                case "8":
+                    nameDay = "Август";
+                    break;
+
+                case "9":
+                    nameDay = "Сентябрь";
+                    break;
+
+                case "10":
+                    nameDay = "Октябрь";
+                    break;
+
+                case "11":
+                    nameDay = "Ноябрь";
+                    break;
+                    
+                case "12":
+                    nameDay = "Декабрь";
+                    break;
+                    
+                default:nameDayMonth = "Ошибка! Неверный номер месяца."
+            }
+
+            switch (dayWeek) {
+                case "1":
+                    nameDayWeek = "Понедельник"; 
+                    break;
+                
+                case "2":
+                    nameDayWeek = "Вторник";
+                    break;
+
+                case "3":
+                    nameDayWeek = "Среда";
+                    break;
+                    
+                case "4":
+                    nameDayWeek = "Четверг";
+                    break;
+                    
+                case "5":
+                    nameDayWeek = "Пятница";
+                    break;
+
+                case "6":
+                    nameDayWeek = "Суббота";
+                    break;
+
+                case "7":
+                    nameDayWeek = "Воскресенье";
+                    break;
+                    
+                default:nameDayWeek = "Ошибка! Неверный день недели."
+            }
+            document.write('Сегодня – ' + nameDayWeek);
+        }
+    </script>
+    </body>
+</html>
